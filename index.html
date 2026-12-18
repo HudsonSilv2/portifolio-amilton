@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfólio</title>
+  <meta name="description" content="Portfólio de design.">
+  <meta name="theme-color" content="#E4EAF7">
+  <!-- Remova a linha abaixo quando o conteúdo real estiver publicado -->
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23243F8B'/%3E%3Cpath d='M7 26V15a9 9 0 0 1 18 0v11z' fill='%23F49F1F'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip" href="#trabalhos">Ir para os trabalhos</a>
+
+  <div class="page">
+    <header class="bar">
+      <a class="bar-brand" href="#topo" id="brand">Portfólio</a>
+      <nav aria-label="Principal">
+        <ul class="bar-nav">
+          <li><a href="#trabalhos">Trabalhos</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="topo">
+      <section class="panel panel--blue hero" aria-labelledby="nome">
+        <h1 class="name" id="nome"></h1>
+        <div class="hero-meta">
+          <div class="hero-main">
+            <p class="hero-intro" id="intro"></p>
+            <div class="hero-actions">
+              <a class="btn btn--accent" href="#trabalhos">Ver trabalhos</a>
+              <a class="btn btn--ghost" href="#contato">Falar comigo</a>
+            </div>
+          </div>
+          <ul class="hero-facts">
+            <li class="chip" id="role"></li>
+            <li class="chip" id="city"></li>
+            <li class="chip chip--avail" id="availability"></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="panel panel--light" id="trabalhos" aria-labelledby="trabalhos-titulo">
+        <div class="sec-head">
+          <h2 id="trabalhos-titulo">Trabalhos selecionados</h2>
+          <p class="count" id="count"></p>
+        </div>
+        <ul class="grid" id="index"></ul>
+      </section>
+
+      <section class="panel panel--blue" id="sobre" aria-labelledby="sobre-titulo">
+        <div class="sec-head">
+          <h2 id="sobre-titulo">Sobre</h2>
+        </div>
+        <div class="about">
+          <p class="about-statement" id="statement"></p>
+          <div class="about-body">
+            <div id="about-text"></div>
+            <h3 class="about-sub">O que faço</h3>
+            <ul class="services" id="services"></ul>
+            <p class="tools" id="tools"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel panel--light" id="contato" aria-labelledby="contato-titulo">
+        <div class="sec-head">
+          <h2 id="contato-titulo">Contato</h2>
+        </div>
+        <a class="mail" id="mail" href="#"></a>
+        <div class="contact-row">
+          <a class="btn btn--accent" id="mail-cta" href="#">Enviar e-mail</a>
+          <button class="btn btn--soft" id="copy" type="button">Copiar e-mail</button>
+          <ul class="social" id="social"></ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p id="foot-copy"></p>
+      <a href="#topo">Voltar ao topo</a>
+    </footer>
+  </div>
+
+  <dialog class="case" id="case" aria-labelledby="case-title"></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript><p class="noscript">Este portfólio precisa de JavaScript para exibir os projetos.</p></noscript>
+
+  <script src="js/content.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
